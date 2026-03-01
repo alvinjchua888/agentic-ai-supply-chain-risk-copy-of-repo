@@ -1,0 +1,768 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "title-main",
+      "type": "text",
+      "x": 170,
+      "y": 10,
+      "width": 460,
+      "height": 35,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 9999,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "Supply Chain Risk Intelligence \u2014 Agent Graph",
+      "fontFamily": 1,
+      "fontSize": 22,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "baseline": 20,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": null,
+      "originalText": "Supply Chain Risk Intelligence \u2014 Agent Graph",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "shape-start",
+      "type": "ellipse",
+      "x": 320,
+      "y": 60,
+      "width": 160,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#a6e3a1",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 17240,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-start-market",
+          "type": "arrow"
+        },
+        {
+          "id": "text-start",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "shape-market",
+      "type": "rectangle",
+      "x": 270,
+      "y": 150,
+      "width": 260,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#89b4fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 15788,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-start-market",
+          "type": "arrow"
+        },
+        {
+          "id": "arrow-market-logistics",
+          "type": "arrow"
+        },
+        {
+          "id": "text-market",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "shape-logistics",
+      "type": "rectangle",
+      "x": 270,
+      "y": 270,
+      "width": 260,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#fab387",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 3345,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-market-logistics",
+          "type": "arrow"
+        },
+        {
+          "id": "arrow-logistics-inventory",
+          "type": "arrow"
+        },
+        {
+          "id": "text-logistics",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "shape-inventory",
+      "type": "rectangle",
+      "x": 270,
+      "y": 390,
+      "width": 260,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#a6e3a1",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 26983,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-logistics-inventory",
+          "type": "arrow"
+        },
+        {
+          "id": "arrow-inventory-executive",
+          "type": "arrow"
+        },
+        {
+          "id": "text-inventory",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "shape-executive",
+      "type": "rectangle",
+      "x": 270,
+      "y": 510,
+      "width": 260,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#cba6f7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 38575,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-inventory-executive",
+          "type": "arrow"
+        },
+        {
+          "id": "arrow-executive-end",
+          "type": "arrow"
+        },
+        {
+          "id": "text-executive",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "shape-end",
+      "type": "ellipse",
+      "x": 320,
+      "y": 630,
+      "width": 160,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "#f38ba8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 63510,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "arrow-executive-end",
+          "type": "arrow"
+        },
+        {
+          "id": "text-end",
+          "type": "text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "text-start",
+      "type": "text",
+      "x": 320,
+      "y": 76.25,
+      "width": 160,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 60618,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "START",
+      "fontFamily": 1,
+      "fontSize": 14,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 14,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-start",
+      "originalText": "START",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "text-market",
+      "type": "text",
+      "x": 270,
+      "y": 170.0,
+      "width": 260,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 28389,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "Market Analyst\nGeopolitical Risk",
+      "fontFamily": 1,
+      "fontSize": 16,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 16,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-market",
+      "originalText": "Market Analyst\nGeopolitical Risk",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "text-logistics",
+      "type": "text",
+      "x": 270,
+      "y": 291.25,
+      "width": 260,
+      "height": 37.5,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 28472,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "Logistics Coordinator\nTransit & Routes",
+      "fontFamily": 1,
+      "fontSize": 15,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 15,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-logistics",
+      "originalText": "Logistics Coordinator\nTransit & Routes",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "text-inventory",
+      "type": "text",
+      "x": 270,
+      "y": 410.0,
+      "width": 260,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 37977,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "Inventory Strategist\nStock Risk",
+      "fontFamily": 1,
+      "fontSize": 16,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 16,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-inventory",
+      "originalText": "Inventory Strategist\nStock Risk",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "text-executive",
+      "type": "text",
+      "x": 270,
+      "y": 531.25,
+      "width": 260,
+      "height": 37.5,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 3504,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "Executive Orchestrator\nFinal Report",
+      "fontFamily": 1,
+      "fontSize": 15,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 15,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-executive",
+      "originalText": "Executive Orchestrator\nFinal Report",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "text-end",
+      "type": "text",
+      "x": 320,
+      "y": 646.25,
+      "width": 160,
+      "height": 17.5,
+      "angle": 0,
+      "strokeColor": "#1e1e2e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 49629,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "text": "END",
+      "fontFamily": 1,
+      "fontSize": 14,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "baseline": 14,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": [],
+      "containerId": "shape-end",
+      "originalText": "END",
+      "lineHeight": 1.25
+    },
+    {
+      "id": "arrow-start-market",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 110,
+      "width": 0.0,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 50353,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          40
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "shape-start",
+        "focus": 0,
+        "gap": 5
+      },
+      "endBinding": {
+        "elementId": "shape-market",
+        "focus": 0,
+        "gap": 5
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": []
+    },
+    {
+      "id": "arrow-market-logistics",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 230,
+      "width": 0.0,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 43704,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          40
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "shape-market",
+        "focus": 0,
+        "gap": 5
+      },
+      "endBinding": {
+        "elementId": "shape-logistics",
+        "focus": 0,
+        "gap": 5
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": []
+    },
+    {
+      "id": "arrow-logistics-inventory",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 350,
+      "width": 0.0,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 42543,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          40
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "shape-logistics",
+        "focus": 0,
+        "gap": 5
+      },
+      "endBinding": {
+        "elementId": "shape-inventory",
+        "focus": 0,
+        "gap": 5
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": []
+    },
+    {
+      "id": "arrow-inventory-executive",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 470,
+      "width": 0.0,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2520,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          40
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "shape-inventory",
+        "focus": 0,
+        "gap": 5
+      },
+      "endBinding": {
+        "elementId": "shape-executive",
+        "focus": 0,
+        "gap": 5
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": []
+    },
+    {
+      "id": "arrow-executive-end",
+      "type": "arrow",
+      "x": 400.0,
+      "y": 590,
+      "width": 0.0,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#4f46e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 37697,
+      "version": 1,
+      "versionNonce": 1,
+      "isDeleted": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          40
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "shape-executive",
+        "focus": 0,
+        "gap": 5
+      },
+      "endBinding": {
+        "elementId": "shape-end",
+        "focus": 0,
+        "gap": 5
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": []
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#1a1a2e"
+  },
+  "files": {}
+}
